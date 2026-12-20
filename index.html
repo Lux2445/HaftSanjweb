@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ҲафтСанҷ – проверьте работу за границей до оплаты</title>
+<meta name="claude:search" content="Проверка объявлений о работе за границей для людей из Таджикистана, на русском и таджикском. Человек вставляет текст или ссылку, а страница красной ручкой подчёркивает признаки обмана и объясняет их. Есть семь вопросов с отрывными полосками, поиск фирмы в реестре Великобритании и телефоны помощи. Вид бумажного объявления на стене подъезда.">
+<meta name="description" content="Вставьте объявление о работе за границей или ссылку. Отметим, что в нём похоже на обман. На таджикском и русском, бесплатно, без регистрации.">
+<meta name="theme-color" content="#EDF2EF">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@700;900&family=Golos+Text:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#ad" data-t="skip">К проверке</a>
+
+<header class="top">
+  <a class="logo" href="#check"><svg viewBox="0 0 34 34" aria-hidden="true"><path class="lp" d="M2 2h30v15H2z"/><path class="ls" d="M2 19h3v13H2zM6.5 19h3v13h-3zM11 19h3v13h-3zM15.5 19h3v8h-3zM20 19h3v13h-3zM24.500 19h3v13h-3zM29 19h3v13h-3z"/><path class="lr" d="M6 11c5-3 8 2 12-1s6-2 10-1"/></svg><span data-name></span></a>
+  <nav class="links" aria-label="Разделы" data-a="nav">
+    <a href="#check" data-t="n_check"></a><a href="#seven" data-t="n_seven"></a><a href="#firm" data-t="n_firm"></a><a href="#learn" data-t="n_learn"></a><a href="#help" data-t="n_help"></a>
+  </nav>
+  <div class="lang" role="group" aria-label="Забон / Язык"><button type="button" data-lang="tj" lang="tg">Тоҷикӣ</button><button type="button" data-lang="ru" lang="ru">Русский</button></div>
+</header>
+
+<main>
+  <section id="check" class="hero">
+    <div class="ask" id="ask">
+      <div class="say">
+        <h1 data-h="h1"></h1>
+        <p class="lead" data-t="lead"></p>
+      </div>
+      <div class="desk">
+        <form class="sheet" id="form" novalidate>
+          <div class="sheet-top"><label for="ad" data-t="label"></label><span><button type="button" class="txt" id="paste" data-t="paste" hidden></button><button type="button" class="txt" id="clear" data-t="clear" hidden></button></span></div>
+          <textarea id="ad" rows="8" maxlength="8000" data-p="ph" autocomplete="off" spellcheck="false"></textarea>
+          <p class="warn" id="warn" role="alert"></p>
+          <button class="tear" type="submit" id="go"><span data-t="go"></span></button>
+        </form>
+        <div class="under">
+          <p class="lock" data-t="private"></p>
+          <p class="tries"><span data-t="try"></span> <button type="button" class="txt" data-ex="1" data-t="ex_link"></button> <button type="button" class="txt" data-ex="2" data-t="ex_ok"></button></p>
+          <details class="shot"><summary data-t="shot_q"></summary><p data-h="shot_a"></p></details>
+        </div>
+      </div>
+      <figure class="spec" id="spec"></figure>
+    </div>
+    <div class="result" id="result" hidden></div>
+  </section>
+
+  <section id="seven" class="seven">
+    <div class="seven-say"><h2 data-h="h_seven"></h2><p data-t="p_seven"></p></div>
+    <div class="notice">
+      <div class="notice-body" id="quiz" aria-live="polite"></div>
+      <ol class="strips" id="strips"></ol>
+    </div>
+  </section>
+
+  <section id="firm" class="firm">
+    <form id="firmform" novalidate>
+      <h2><span data-t="firm_a"></span> <input id="firmname" type="text" maxlength="80" autocomplete="off" autocapitalize="words" spellcheck="false" data-p="firm_ph" data-l="firm_l"> <span data-t="firm_b"></span></h2>
+      <p><button class="btn solid" data-t="firm_go"></button> <small id="firmnote"></small></p>
+    </form>
+    <div class="firm-out" id="firmout" aria-live="polite"></div>
+  </section>
+
+  <section id="learn" class="learn">
+    <h2 data-h="h_learn"></h2>
+    <div class="topics" id="topics"></div>
+  </section>
+
+  <section id="help" class="help">
+    <div class="help-head"><h2 data-h="h_help"></h2><button type="button" class="txt" id="leave" data-t="leave"></button></div>
+    <a class="bignum" id="hot"><small>+992</small><span>900 800 800</span></a>
+    <div class="help-row">
+      <div class="line"><p data-t="hot_p"></p><p class="acts"><a class="btn solid" id="hotcall" data-t="call"></a><a class="btn" id="hotwa" target="_blank" rel="noopener" data-t="wa"></a></p></div>
+      <div class="other"><a href="tel:102">102</a><p data-t="p102"></p><a class="sm" href="tel:+992372312711">+992 37 231 27 11</a><p data-t="pcenter"></p></div>
+    </div>
+    <div class="abroad"><h3 data-t="h_abroad"></h3><div class="lands" id="lands" role="group"></div><div id="land" aria-live="polite"></div></div>
+    <details class="report" id="report"><summary data-t="rep_q"></summary><div id="rep"></div></details>
+  </section>
+</main>
+
+<footer class="end">
+  <div class="tg" id="telegram"><h2 data-t="h_tg"></h2><p data-t="p_tg"></p><p id="tgbtn"></p></div>
+  <div class="fine"><p data-t="f_sign"></p><p data-t="f_private"></p><details><summary data-t="src"></summary><ul id="sources"></ul></details></div>
+</footer>
+
+<nav class="dock" data-a="nav" aria-label="Разделы">
+  <a href="#check"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18H5zM8 8h8M8 12h8"/><path class="r" d="M8 16c2-1 3 1 5 0s2 0 3 0"/></svg><span data-t="n_check"></span></a>
+  <a href="#seven"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v7H3zM6 11v9M10 11v9M14 11v5M18 11v9"/></svg><span data-t="n_seven"></span></a>
+  <a href="#learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-2-5-2-9-2v14c4 0 7 0 9 2 2-2 5-2 9-2V4c-4 0-7 0-9 2zM12 6v14"/></svg><span data-t="n_learn"></span></a>
+  <a href="#help"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h4l2 5-3 2c1 3 2 4 5 5l2-3 5 2v4c0 2-2 3-4 3C9 20 4 13 3 6c0-2 1-3 3-3z"/></svg><span data-t="n_help"></span></a>
+</nav>
+<div class="toast" id="toast" role="status"></div>
+<noscript><p class="nojs">Для проверки нужен JavaScript. Горячая линия «Хатти оҷилӣ»: +992 900 800 800</p></noscript>
+
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script>window.onerror = function () { if (!window.Engine) document.getElementById('warn').textContent = 'Браузер слишком старый для проверки. Обновите его или позвоните: +992 900 800 800'; }; if (!window.HS) document.getElementById('warn').textContent = 'Файлы сайта лежат не рядом. Откройте всю папку web или файл HaftSanj_site.html';</script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
